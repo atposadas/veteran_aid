@@ -1,0 +1,15 @@
+import json
+
+with open('jobs.json', 'r') as file:
+    data = json.load(file)
+
+filtered_data = []
+required_attributes = ['job_id', 'agency', 'posting_type', 'number_of_positions', 'business_title', 'civil_service_title', 'title_classification', 'title_code_no', 'level', 'job_category', 'full_time_part_time_indicator', 'career_level', 'salary_range_from', 'salary_range_to', 'salary_frequency', 'work_location', 'division_work_unit', 'job_description', 'minimum_qual_requirements', 'additional_information', 'to_apply', 'residency_requirement', 'posting_date', 'posting_updated', 'process_date']
+for entry in data:
+    if 'post_until' in entry:
+        del entry['post_until']
+    if all(key in entry for key in required_attributes):
+        filtered_data.append(entry)
+
+with open('output.json', 'w') as output_file:
+    json.dump(filtered_data, output_file, indent=4)

@@ -1,0 +1,15 @@
+/* NavbarComp.css */
+.centered-navbar {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .navbar-content {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-content .navbar-brand {
+    margin-right: 20px;
+  }

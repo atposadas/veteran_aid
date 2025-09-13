@@ -1,0 +1,12 @@
+node_modules
+config.py
+missing_entry.py
+output.json
+output.txt
+example_populate.py
+/venv/
+<<<<<<< HEAD
+
+=======
+*.pyc
+>>>>>>> refs/remotes/origin/main

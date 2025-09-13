@@ -1,0 +1,85 @@
+@startuml diagram
+
+class healthcare {
+    #id\t\t\t\tint
+    +name\t\t\tString
+    +ftype\t\t\t\tString
+    +classification\t\tString
+    +website\t\t\tString
+    #longitude\t\t\tfloat
+    #latitude\t\t\tfloat
+    +address\t\t\tString
+    +city\t\t\t\tString
+    +state\t\t\t\tString
+    +postal_code\t\tString
+    +contact\t\t\tString
+    +url\t\t\t\tString
+    --
+    indexes
+}
+
+class housing {
+    #id\t\t\t\tint
+    +address\t\t\tString
+    +borough\t\t\tString
+    +postcode\t\t\tString
+    #longitude\t\t\tfloat
+    #latitude\t\t\tfloat
+    +project\t\t\tString
+    ~complete_date\t\tDateTime
+    +eas\t\t\t\tString
+    #eliu\t\t\t\tint
+    #vliu\t\t\t\tint
+    #liu\t\t\t\tint
+    #total_units\t\tint
+    +url\t\t\t\tString
+    --indexes
+}
+
+class jobs{
+    #id\t\t\t\t\tint
+    +title\t\t\t\t\tString
+    +full_part_time_indicator\tString
+    +career_level\t\t\tString
+    +level\t\t\t\t\tString
+    #pay_low_end\t\t\tfloat
+    #pay_high_end\t\t\tfloat
+    +pay_frequency\t\t\tString
+    +location\t\t\t\tString
+    #longitude\t\t\t\tfloat
+    #latitude\t\t\t\tfloat
+    +number_of_positions\tString
+    +requirements\t\t\tString
+    ~posting_date\t\t\tDateTime
+    +residency_requirement\tString
+    +url\t\t\t\t\tString
+    --
+    indexes
+}
+
+class healthcare_housing_association {
+    #healthcare_id\t\t\t\tint
+    #housing_id\t\t\t\tint
+    --
+    indexes
+}
+
+class healthcare_jobs_association {
+    #healthcare_id\t\t\tint
+    #jobs_id\t\t\t\tint
+    --
+    indexes
+}
+
+class housing_jobs_association {
+    #housing_id\t\t\tint
+    #jobs_id\t\t\t\tint
+    --\indexes
+}
+
+healthcare <---RIGHT--- healthcare_housing_association 
+housing <---LEFT--- healthcare_housing_association 
+healthcare <---DOWN--- healthcare_jobs_association
+jobs <---LEFT--- healthcare_jobs_association
+housing <---DOWN--- housing_jobs_association
+jobs <---RIGHT--- housing_jobs_association

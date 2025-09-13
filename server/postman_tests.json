@@ -1,0 +1,252 @@
+{
+    "info": {
+      "_postman_id": "c304c6a7-fda1-4787-8cfe-0ad83f3c4289",
+      "name": "Veteran Aid API",
+      "description": "An API for fetching collections of instances with pagination, fetching a single instance, filtering collections, and sorting collections.",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+      "_exporter_id": "29974261",
+      "_collection_link": "https://web.postman.co/workspace/My-Workspace~c304c6a7-fda1-4787-8cfe-0ad83f3c4289/collection/21615642-be1308d5-decc-41a3-9e73-1b0a706b01d2"
+    },
+    "item": [
+      {
+        "name": "Healthcare",
+        "item": [
+          {
+            "name": "Fetch Collection of Healthcare Centers",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/healthcare?page[size]=<page_size>&page[number]=<page_number>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "healthcare"],
+                "query": [
+                  {
+                    "key": "page[size]",
+                    "value": "<page_size>"
+                  },
+                  {
+                    "key": "page[number]",
+                    "value": "<page_number>"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Fetch a collection of healthcare centers."
+            }
+          },
+          {
+            "name": "Fetch Single Healthcare Instance",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/healthcare/<id>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "healthcare", "<id>"]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Fetch a single healthcare instance by ID."
+            }
+          }
+        ]
+      },
+      {
+        "name": "Housing",
+        "item": [
+          {
+            "name": "Fetch Collection of Housing Instances",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/housing?page[number]=<page_number>&page[size]=<page_size>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "housing"],
+                "query": [
+                  {
+                    "key": "page[number]",
+                    "value": "<page_number>"
+                  },
+                  {
+                    "key": "page[size]",
+                    "value": "<page_size>"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Fetch a collection of housing instances."
+            }
+          },
+          {
+            "name": "Fetch Single Housing Instance",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/housing/<id>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "housing", "<id>"]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Fetch a single housing instance by ID."
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jobs",
+        "item": [
+          {
+            "name": "Fetch Collection of Job Instances",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/jobs?page[number]=<page_number>&page[size]=<page_size>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "jobs"],
+                "query": [
+                  {
+                    "key": "page[number]",
+                    "value": "<page_number>"
+                  },
+                  {
+                    "key": "page[size]",
+                    "value": "<page_size>"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Fetch a collection of job instances."
+            }
+          },
+          {
+            "name": "Fetch Single Job Instance",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/jobs/<id>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "jobs", "<id>"]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Fetch a single job instance by ID."
+            }
+          },
+          {
+            "name": "Filtering Jobs",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/jobs?filter[objects]=<filter_objects>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "jobs"],
+                "query": [
+                  {
+                    "key": "filter[objects]",
+                    "value": "<filter_objects>"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Filter jobs based on objects."
+            }
+          },
+          {
+            "name": "Sorting Jobs",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/jobs?sort=<attribute>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "jobs"],
+                "query": [
+                  {
+                    "key": "sort",
+                    "value": "<attribute>"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Sort jobs by a specified attribute."
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sorting Housing",
+        "item": [
+          {
+            "name": "Sorting Housing",
+            "request": {
+              "method": "GET",
+              "url": {
+                "raw": "https://backend.vetsaid.me/api/housing?sort=<attribute>",
+                "protocol": "https",
+                "host": ["backend", "vetsaid", "me"],
+                "path": ["api", "housing"],
+                "query": [
+                  {
+                    "key": "sort",
+                    "value": "<attribute>"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "Accept",
+                  "value": "application/vnd.api+json"
+                }
+              ],
+              "description": "Sort housing instances by a specified attribute."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  

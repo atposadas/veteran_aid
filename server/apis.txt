@@ -1,0 +1,326 @@
+API: VA Facilities API
+Base URL: https://sandbox-api.va.gov/services/va_facilities/v1/
+Endpoint 1: /facilites ["GET"]
+
+Required Header:
+    Accept: application/json
+    Apikey: 6j3ctmUSbV1QyLZKV7Lp6AxgyCHaCKih
+
+Params: type=health&state=NY
+Number of Instances: ~70 for the state of New York, ~1300 for US
+Example Response: 
+"data": [
+        {
+            "id": "vha_358",
+            "type": "va_facilities",
+            "attributes": {
+                "name": "Manila VA Clinic",
+                "facilityType": "va_health_facility",
+                "classification": "Other Outpatient Services (OOS)",
+                "parent": {
+                    "id": "vha_358",
+                    "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358"
+                },
+                "lat": 14.54408,
+                "long": 120.99139,
+                "timeZone": "Asia/Manila",
+                "address": {
+                    "physical": {
+                        "zip": "01302",
+                        "city": "Pasay City",
+                        "state": "PH",
+                        "address1": "1501 Roxas Boulevard",
+                        "address2": "NOX3 Seafront Compound"
+                    }
+                },
+                "phone": {
+                    "main": "808-433-5254",
+                    "pharmacy": "808-433-5254",
+                    "patientAdvocate": "808-433-5254",
+                    "enrollmentCoordinator": "808-433-5254"
+                },
+                "hours": {
+                    "monday": "730AM-430PM",
+                    "tuesday": "730AM-430PM",
+                    "wednesday": "730AM-430PM",
+                    "thursday": "730AM-430PM",
+                    "friday": "730AM-430PM",
+                    "saturday": "Closed",
+                    "sunday": "Closed"
+                },
+                "services": {
+                    "health": [
+                        {
+                            "name": "Audiology",
+                            "serviceId": "audiology",
+                            "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services/audiology"
+                        },
+                        {
+                            "name": "Cardiology",
+                            "serviceId": "cardiology",
+                            "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services/cardiology"
+                        },
+                        {
+                            "name": "Dermatology",
+                            "serviceId": "dermatology",
+                            "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services/dermatology"
+                        },
+                        {
+                            "name": "Gastroenterology",
+                            "serviceId": "gastroenterology",
+                            "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services/gastroenterology"
+                        },
+                        {
+                            "name": "MentalHealth",
+                            "serviceId": "mentalHealth",
+                            "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services/mentalHealth"
+                        },
+                        {
+                            "name": "Ophthalmology",
+                            "serviceId": "ophthalmology",
+                            "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services/ophthalmology"
+                        }
+                    ],
+                    "link": "https://sandbox-api.va.gov/services/va_facilities/v1/facilities/vha_358/services",
+                    "lastUpdated": "2023-10-06"
+                },
+                "satisfaction": {
+                    "health": {
+                        "specialtyCareUrgent": 0.0,
+                        "specialtyCareRoutine": 0.8700000047683716
+                    },
+                    "effectiveDate": "2022-06-28"
+                },
+                "mobile": false,
+                "operatingStatus": {
+                    "code": "NORMAL"
+                },
+                "visn": "21"
+            }
+        }
+]
+
+
+API: USAJOBS API
+Base URL: https://data.usajobs.gov/
+Endpoint 1: /api/Search ["GET"]
+
+Required Header:
+    Host: data.usajobs.gov
+    User-Agent: davidbockelman@utexas.edu
+    Authorization-Key: hrq5laT+RBzzY0MYoRAaLuQgLpdlGKm0v1A5SfzxJDY=
+
+Params: LocationName=New%20York%20City,%20New%20York
+Number of Instances: ~2000 for NYC
+Example Response:
+{   
+    "LanguageCode": "EN",   
+    "SearchParameters": {},   
+    "SearchResult": {     
+        "SearchResultCount": 25,     
+        "SearchResultCountAll": 100,     
+        "SearchResultItems": [       
+            {         
+                "MatchedObjectId": "21947200",         
+                "MatchedObjectDescriptor": {           
+                    "PositionID": "SW62210-05-1716110PB411413H",           
+                    "PositionTitle": "IT SPECIALIST (INFOSEC/NETWORK)",           
+                    "PositionURI": "https://www.usajobs.gov/GetJob/ViewDetails/21947200",           
+                    "ApplyURI": [             
+                        "https://www.usajobs.gov/GetJob/ViewDetails/21947200?PostingChannelID=RESTAPI"           
+                    ],           
+                    "PositionLocationDisplay": "Point Loma Complex, San Diego, California",           
+                    "PositionLocation": [             
+                        {               
+                            "LocationName": "Point Loma Complex, San Diego, California",               
+                            "CountryCode": "United States",               
+                            "CountrySubDivisionCode": "California",               
+                            "CityName": "Point Loma Complex, San Diego, California",               
+                            "Longitude": -117.194382,               
+                            "Latitude": 32.7042961             
+                        }           
+                    ],           
+                    "OrganizationName": "Space and Naval Warfare Systems Command",           
+                    "DepartmentName": "Department of the Navy",           
+                    "JobCategory": [             
+                        {               
+                            "Name": "Information Technology",               
+                            "Code": "2200"             
+                        },             
+                        {               
+                            "Name": "Information Technology Management",               
+                            "Code": "2210"             
+                        }           
+                    ],           
+                    "JobGrade": [             
+                        {               
+                            "Code": "NO"             
+                        }           
+                    ],           
+                    "PositionSchedule": [             
+                        {               
+                            "Name": "Full Time",               
+                            "Code": "1"             
+                        }           
+                    ],           
+                    "PositionOfferingType": [             
+                        {               
+                            "Name": "Permanent",               
+                            "Code": "15317"             
+                        }           
+                    ],           
+                    "QualificationSummary": "...",           
+                    "PositionRemuneration": [             
+                        {               
+                            "MinimumRange": "92108",               
+                            "MaximumRange": "119746",               
+                            "RateIntervalCode": "PA",               
+                            "Description": "Per Year"             
+                        }           
+                    ],           
+                    "PositionStartDate": "2016-06-05T00:00:00Z",           
+                    "PositionEndDate": "2016-12-01T00:00:00Z",           
+                    "PublicationStartDate": "2016-06-05T00:00:00Z",           
+                    "ApplicationCloseDate": "2016-12-01T00:00:00Z",           
+                    "PositionFormattedDescription": [             
+                        {               
+                            "Content": "This announcement is being used to recruit qualified individuals, under the Office of Personnel Management (OPM) Direct Hire Authority, authorized by 5 United States Code (U.S.C.), Section 3304 and 5 Code of Federal Regulations (CFR) Part 337, Subpart B. The Rule of Three, Veteran's Preference and t",               
+                            "Label": "Dynamic Teaser",               
+                            "LabelDescription": "Hit highlighting for keyword searches."             
+                        }           
+                    ],           
+                    "UserArea": {             
+                        "Details": {               
+                            "MajorDuties": "Major Duties and Responsibilities: ...",               
+                            "Education": "EDUCATION: ...",               
+                            "Requirements": "",               
+                            "Evaluations": "...",               
+                            "HowToApply": "...",               
+                            "WhatToExpectNext": "...",               
+                            "RequiredDocuments": "...",               
+                            "Benefits": "...",               
+                            "BenefitsUrl": "",               
+                            "OtherInformation": "...",               
+                            "KeyRequirements": [],               
+                            "JobSummary": "...",               
+                            "WhoMayApply": {                 
+                                "Name": "United States Citizens",                 
+                                "Code": "15514"               
+                            },               
+                            "LowGrade": "05",               
+                            "HighGrade": "05",               
+                            "SubAgencyName": "Space and Naval Warfare System Command Pacific",               
+                            "OrganizationCodes": "DD/NV/NV39"             
+                        },             
+                        "IsRadialSearch": false           
+                    }         
+                },         
+                "RelevanceRank": 0.0       
+            }     
+        ],     
+        "UserArea": {       
+            "Refiners": {         
+                "Organization": [           
+                    {             
+                        "RefinementName": "AG/AG02",             
+                        "RefinementCount": "1",             
+                        "RefinementToken": "^AG/AG02$",             
+                        "RefinementValue": "AG/AG02"           
+                    }         
+                ],         
+                "GradeBucket": [           
+                    {             
+                        "RefinementName": "12",             
+                        "RefinementCount": "46",             
+                        "RefinementToken": "^12$",             
+                        "RefinementValue": "12"           
+                    }         
+                ],         
+                "SalaryBucket": [           
+                    {             
+                        "RefinementName": "75",             
+                        "RefinementCount": "80",             
+                        "RefinementToken": "^75$",             
+                        "RefinementValue": "75"           
+                    }         
+                ],         
+                "PositionOfferingTypeCode": [           
+                    {             
+                        "RefinementName": "15317",             
+                        "RefinementCount": "86",             
+                        "RefinementToken": "15317",             
+                        "RefinementValue": "15317"           
+                    }         
+                ],         
+                "PositionScheduleTypeCode": [           
+                    {             
+                        "RefinementName": "1",             
+                        "RefinementCount": "100",             
+                        "RefinementToken": "1",             
+                        "RefinementValue": "1"           
+                    }         
+                ],         
+                "JobCategoryCode": [           
+                    {             
+                        "RefinementName": "2200/2210",             
+                        "RefinementCount": "100",             
+                        "RefinementToken": "^2200/2210$",             
+                        "RefinementValue": "2200/2210"           
+                    }         
+                ]       
+            },       
+            "NumberOfPages": "4",       
+            "IsRadialSearch": false     
+        }   
+    } 
+}
+
+API: NYC Open Data
+Endpoint 1: https://data.cityofnewyork.us/resource/hg8x-zxpr.json ["GET"]
+Required Header: None
+Params: None
+Number of Instances: ~6000 Buildings
+Example Response:
+{
+        "project_id": "44218",
+        "project_name": "MEC E. 125TH ST. PARCEL B WEST",
+        "project_start_date": "2018-12-31T00:00:00.000",
+        "project_completion_date": "2022-02-16T00:00:00.000",
+        "building_id": "987329",
+        "house_number": "2319",
+        "street_name": "3 AVENUE",
+        "borough": "Manhattan",
+        "postcode": "10035",
+        "bbl": "1017907501",
+        "bin": "1054691",
+        "community_board": "MN-11",
+        "council_district": "8",
+        "census_tract": "242",
+        "neighborhood_tabulation_area": "MN34",
+        "latitude": "40.804262",
+        "longitude": "-73.935383",
+        "latitude_internal": "40.80383",
+        "longitude_internal": "-73.93504",
+        "building_completion_date": "2022-02-16T00:00:00.000",
+        "reporting_construction_type": "New Construction",
+        "extended_affordability_status": "No",
+        "prevailing_wage_status": "Non Prevailing Wage",
+        "extremely_low_income_units": "0",
+        "very_low_income_units": "101",
+        "low_income_units": "101",
+        "moderate_income_units": "0",
+        "middle_income_units": "93",
+        "other_income_units": "2",
+        "studio_units": "83",
+        "_1_br_units": "70",
+        "_2_br_units": "129",
+        "_3_br_units": "15",
+        "_4_br_units": "0",
+        "_5_br_units": "0",
+        "_6_br_units": "0",
+        "unknown_br_units": "0",
+        "counted_rental_units": "297",
+        "counted_homeownership_units": "0",
+        "all_counted_units": "297",
+        "total_units": "404"
+}
